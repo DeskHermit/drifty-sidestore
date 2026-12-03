@@ -1,24 +1,24 @@
 {
   "name": "Driftywinds YTKACE",
   "identifier": "com.community.driftywinds.youtube.ytkace",
-  "subtitle": "Latest: YTKACE v1.1.9 + Tweaks | YouTube v21.47.6",
+  "subtitle": "Latest: YTKACE v1.2.0 + Tweaks | YouTube v21.47.6",
   "iconURL": "https://raw.githubusercontent.com/DeskHermit/drifty-sidestore/main/assets/ytkace.png",
   "apps": [
     {
       "name": "YTKACE",
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "Driftywinds (community repack)",
-      "subtitle": "YTKACE v1.1.9 + Tweaks | YouTube v21.47.6",
-      "localizedDescription": "Latest release: YTKACE v1.1.9 + Tweaks | YouTube v21.47.6\nTelegram description: YTKACE (v1.1.9) + Tweaks v21.47.6\n\nYTKACE with additional YouTube tweaks.\nUnofficial, third-party release.",
+      "subtitle": "YTKACE v1.2.0 + Tweaks | YouTube v21.47.6",
+      "localizedDescription": "Latest release: YTKACE v1.2.0 + Tweaks | YouTube v21.47.6\nTelegram description: YTKACE (v1.2.0) + Tweaks v21.47.6\n\nYTKACE with additional YouTube tweaks.\nUnofficial, third-party release.",
       "iconURL": "https://raw.githubusercontent.com/DeskHermit/drifty-sidestore/main/assets/ytkace.png",
       "versions": [
         {
           "version": "21.47.6",
           "buildVersion": "21.47.6",
-          "date": "2026-11-24",
-          "downloadURL": "https://github.com/DeskHermit/drifty-sidestore/releases/download/ytkace-raw-tg-24197/YTKACE_1.1.9_YouTube_21.47.6_tweaks.ipa",
-          "size": 138421546,
-          "localizedDescription": "YTKACE v1.1.9 + Tweaks | YouTube v21.47.6\n\nTelegram description: YTKACE (v1.1.9) + Tweaks v21.47.6\n\nOriginal Telegram attachment: YTKACE_1.1.9_YouTube_21.47.6_tweaks.ipa\nUpstream version/build: 21.47.6/21.47.6\nSHA-256: a550f2e6b46749a6d12dab03ec089f70c0989f0588e6456ec898527eba9b56b2\nFile mirrored without modifications."
+          "date": "2026-12-03",
+          "downloadURL": "https://github.com/DeskHermit/drifty-sidestore/releases/download/ytkace-raw-tg-24317/YTKACE_1.2.0_YouTube_21.47.6_tweaks.ipa",
+          "size": 137911928,
+          "localizedDescription": "YTKACE v1.2.0 + Tweaks | YouTube v21.47.6\n\nTelegram description: YTKACE (v1.2.0) + Tweaks v21.47.6\n\nOriginal Telegram attachment: YTKACE_1.2.0_YouTube_21.47.6_tweaks.ipa\nUpstream version/build: 21.47.6/21.47.6\nSHA-256: 3675149c97042d75e7ab95690bb5517fa902604e50df8a1cac2ab580b6c69076\nFile mirrored without modifications."
         },
         {
           "version": "21.44.4",

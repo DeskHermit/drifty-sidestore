@@ -19,6 +19,21 @@
     ],
     "YTKACE": [
       {
+        "telegramMessageId": 24317,
+        "telegramFileName": "YTKACE_1.2.0_YouTube_21.47.6_tweaks.ipa",
+        "bundleIdentifier": "com.google.ios.youtube",
+        "version": "21.47.6",
+        "buildVersion": "21.47.6",
+        "date": "2026-12-03",
+        "downloadURL": "https://github.com/DeskHermit/drifty-sidestore/releases/download/ytkace-raw-tg-24317/YTKACE_1.2.0_YouTube_21.47.6_tweaks.ipa",
+        "size": 137911928,
+        "localizedDescription": "YTKACE v1.2.0 + Tweaks | YouTube v21.47.6\n\nTelegram description: YTKACE (v1.2.0) + Tweaks v21.47.6\n\nOriginal Telegram attachment: YTKACE_1.2.0_YouTube_21.47.6_tweaks.ipa\nUpstream version/build: 21.47.6/21.47.6\nSHA-256: 3675149c97042d75e7ab95690bb5517fa902604e50df8a1cac2ab580b6c69076\nFile mirrored without modifications.",
+        "releaseLabel": "YTKACE v1.2.0 + Tweaks | YouTube v21.47.6",
+        "telegramCaption": "YTKACE (v1.2.0) + Tweaks v21.47.6",
+        "mirrorFormat": "telegram-original-v1",
+        "sha256": "3675149c97042d75e7ab95690bb5517fa902604e50df8a1cac2ab580b6c69076"
+      },
+      {
         "telegramMessageId": 24197,
         "telegramFileName": "YTKACE_1.1.9_YouTube_21.47.6_tweaks.ipa",
         "bundleIdentifier": "com.google.ios.youtube",
@@ -46,6 +61,21 @@
       }
     ],
     "YTLite": [
+      {
+        "telegramMessageId": 24306,
+        "telegramFileName": "YTPlusYTweaks_custom_SDK16.5_v21.47.6.ipa",
+        "bundleIdentifier": "com.google.ios.youtube",
+        "version": "21.47.6",
+        "buildVersion": "21.47.6",
+        "date": "2026-12-02",
+        "downloadURL": "https://github.com/DeskHermit/drifty-sidestore/releases/download/ytlite-raw-tg-24306/YTPlusYTweaks_custom_SDK16.5_v21.47.6.ipa",
+        "size": 155434477,
+        "localizedDescription": "YTLite + Tweaks | YouTube v21.47.6\n\nTelegram description: YTLite (v6.0.1 cracked by SpyG) + Tweaks v21.47.6\n\nOriginal Telegram attachment: YTPlusYTweaks_custom_SDK16.5_v21.47.6.ipa\nUpstream version/build: 21.47.6/21.47.6\nSHA-256: 933db72630d66282236d2c9a14d1603915c4adfa53d3e58f672d666f7854774e\nFile mirrored without modifications.",
+        "releaseLabel": "YTLite + Tweaks | YouTube v21.47.6",
+        "telegramCaption": "YTLite (v6.0.1 cracked by SpyG) + Tweaks v21.47.6",
+        "mirrorFormat": "telegram-original-v1",
+        "sha256": "933db72630d66282236d2c9a14d1603915c4adfa53d3e58f672d666f7854774e"
+      },
       {
         "telegramMessageId": 24198,
         "telegramFileName": "YTPlusYTweaks_custom_SDK16.5_v21.47.6.ipa",

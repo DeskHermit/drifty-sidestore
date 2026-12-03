@@ -9,16 +9,16 @@
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "Driftywinds (community repack)",
       "subtitle": "YTLite + Tweaks | YouTube v21.47.6",
-      "localizedDescription": "Latest release: YTLite + Tweaks | YouTube v21.47.6\nTelegram description: YTLite (v6.0 cracked by SpyG) + Tweaks v21.47.6\n\nYTLite with additional YouTube tweaks.\nUnofficial, third-party release.",
+      "localizedDescription": "Latest release: YTLite + Tweaks | YouTube v21.47.6\nTelegram description: YTLite (v6.0.1 cracked by SpyG) + Tweaks v21.47.6\n\nYTLite with additional YouTube tweaks.\nUnofficial, third-party release.",
       "iconURL": "https://raw.githubusercontent.com/DeskHermit/drifty-sidestore/main/assets/ytlite.png",
       "versions": [
         {
           "version": "21.47.6",
           "buildVersion": "21.47.6",
-          "date": "2026-11-24",
-          "downloadURL": "https://github.com/DeskHermit/drifty-sidestore/releases/download/ytlite-raw-tg-24198/YTPlusYTweaks_custom_SDK16.5_v21.47.6.ipa",
-          "size": 155595164,
-          "localizedDescription": "YTLite + Tweaks | YouTube v21.47.6\n\nTelegram description: YTLite (v6.0 cracked by SpyG) + Tweaks v21.47.6\n\nOriginal Telegram attachment: YTPlusYTweaks_custom_SDK16.5_v21.47.6.ipa\nUpstream version/build: 21.47.6/21.47.6\nSHA-256: 93688f9d0a266748ab3be2914d7bea6d047155e70963ce41257e7921436f3d39\nFile mirrored without modifications."
+          "date": "2026-12-02",
+          "downloadURL": "https://github.com/DeskHermit/drifty-sidestore/releases/download/ytlite-raw-tg-24306/YTPlusYTweaks_custom_SDK16.5_v21.47.6.ipa",
+          "size": 155434477,
+          "localizedDescription": "YTLite + Tweaks | YouTube v21.47.6\n\nTelegram description: YTLite (v6.0.1 cracked by SpyG) + Tweaks v21.47.6\n\nOriginal Telegram attachment: YTPlusYTweaks_custom_SDK16.5_v21.47.6.ipa\nUpstream version/build: 21.47.6/21.47.6\nSHA-256: 933db72630d66282236d2c9a14d1603915c4adfa53d3e58f672d666f7854774e\nFile mirrored without modifications."
         },
         {
           "version": "21.43.5",
