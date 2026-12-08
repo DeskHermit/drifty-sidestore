@@ -1,17 +1,25 @@
 {
   "name": "Driftywinds YTKACE",
   "identifier": "com.community.driftywinds.youtube.ytkace",
-  "subtitle": "Latest: YTKACE v1.2.0 + Tweaks | YouTube v21.47.6",
+  "subtitle": "Latest: YTKACE v1.2.1 + Tweaks | YouTube v21.49.5",
   "iconURL": "https://raw.githubusercontent.com/DeskHermit/drifty-sidestore/main/assets/ytkace.png",
   "apps": [
     {
       "name": "YTKACE",
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "Driftywinds (community repack)",
-      "subtitle": "YTKACE v1.2.0 + Tweaks | YouTube v21.47.6",
-      "localizedDescription": "Latest release: YTKACE v1.2.0 + Tweaks | YouTube v21.47.6\nTelegram description: YTKACE (v1.2.0) + Tweaks v21.47.6\n\nYTKACE with additional YouTube tweaks.\nUnofficial, third-party release.",
+      "subtitle": "YTKACE v1.2.1 + Tweaks | YouTube v21.49.5",
+      "localizedDescription": "Latest release: YTKACE v1.2.1 + Tweaks | YouTube v21.49.5\nTelegram description: YTKACE (v1.2.1) + Tweaks v21.49.5\n\nYTKACE with additional YouTube tweaks.\nUnofficial, third-party release.",
       "iconURL": "https://raw.githubusercontent.com/DeskHermit/drifty-sidestore/main/assets/ytkace.png",
       "versions": [
+        {
+          "version": "21.49.5",
+          "buildVersion": "21.49.5",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/DeskHermit/drifty-sidestore/releases/download/ytkace-raw-tg-24433/YTKACE_1.2.1_YouTube_21.49.5_tweaks.ipa",
+          "size": 139762630,
+          "localizedDescription": "YTKACE v1.2.1 + Tweaks | YouTube v21.49.5\n\nTelegram description: YTKACE (v1.2.1) + Tweaks v21.49.5\n\nOriginal Telegram attachment: YTKACE_1.2.1_YouTube_21.49.5_tweaks.ipa\nUpstream version/build: 21.49.5/21.49.5\nSHA-256: fc5bfe4879c680f5f1c8f222426c58800c669c2901ab1e52baf0f6e12c4b9fda\nFile mirrored without modifications."
+        },
         {
           "version": "21.47.6",
           "buildVersion": "21.47.6",

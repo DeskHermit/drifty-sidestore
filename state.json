@@ -19,6 +19,21 @@
     ],
     "YTKACE": [
       {
+        "telegramMessageId": 24433,
+        "telegramFileName": "YTKACE_1.2.1_YouTube_21.49.5_tweaks.ipa",
+        "bundleIdentifier": "com.google.ios.youtube",
+        "version": "21.49.5",
+        "buildVersion": "21.49.5",
+        "date": "2026-12-08",
+        "downloadURL": "https://github.com/DeskHermit/drifty-sidestore/releases/download/ytkace-raw-tg-24433/YTKACE_1.2.1_YouTube_21.49.5_tweaks.ipa",
+        "size": 139762630,
+        "localizedDescription": "YTKACE v1.2.1 + Tweaks | YouTube v21.49.5\n\nTelegram description: YTKACE (v1.2.1) + Tweaks v21.49.5\n\nOriginal Telegram attachment: YTKACE_1.2.1_YouTube_21.49.5_tweaks.ipa\nUpstream version/build: 21.49.5/21.49.5\nSHA-256: fc5bfe4879c680f5f1c8f222426c58800c669c2901ab1e52baf0f6e12c4b9fda\nFile mirrored without modifications.",
+        "releaseLabel": "YTKACE v1.2.1 + Tweaks | YouTube v21.49.5",
+        "telegramCaption": "YTKACE (v1.2.1) + Tweaks v21.49.5",
+        "mirrorFormat": "telegram-original-v1",
+        "sha256": "fc5bfe4879c680f5f1c8f222426c58800c669c2901ab1e52baf0f6e12c4b9fda"
+      },
+      {
         "telegramMessageId": 24317,
         "telegramFileName": "YTKACE_1.2.0_YouTube_21.47.6_tweaks.ipa",
         "bundleIdentifier": "com.google.ios.youtube",
