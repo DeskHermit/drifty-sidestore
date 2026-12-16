@@ -92,6 +92,21 @@
     ],
     "YTLite": [
       {
+        "telegramMessageId": 24534,
+        "telegramFileName": "YTPlusYTweaks_custom_SDK16.5_v21.50.4.ipa",
+        "bundleIdentifier": "com.google.ios.youtube",
+        "version": "21.50.4",
+        "buildVersion": "21.50.4",
+        "date": "2026-12-16",
+        "downloadURL": "https://github.com/DeskHermit/drifty-sidestore/releases/download/ytlite-raw-tg-24534/YTPlusYTweaks_custom_SDK16.5_v21.50.4.ipa",
+        "size": 157844840,
+        "localizedDescription": "YTLite + Tweaks | YouTube v21.50.4\n\nTelegram description: YTLite (v6.0.2 cracked by Ace) + Tweaks v21.50.4\n\nOriginal Telegram attachment: YTPlusYTweaks_custom_SDK16.5_v21.50.4.ipa\nUpstream version/build: 21.50.4/21.50.4\nSHA-256: 4412c1961f2648bcdd3e4c35b89d5438e187235a8dc9936c51494cb863fcce10\nFile mirrored without modifications.",
+        "releaseLabel": "YTLite + Tweaks | YouTube v21.50.4",
+        "telegramCaption": "YTLite (v6.0.2 cracked by Ace) + Tweaks v21.50.4",
+        "mirrorFormat": "telegram-original-v1",
+        "sha256": "4412c1961f2648bcdd3e4c35b89d5438e187235a8dc9936c51494cb863fcce10"
+      },
+      {
         "telegramMessageId": 24491,
         "telegramFileName": "YTPlusYTweaks_custom_SDK16.5_v21.50.4.ipa",
         "bundleIdentifier": "com.google.ios.youtube",
