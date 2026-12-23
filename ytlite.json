@@ -1,17 +1,25 @@
 {
   "name": "Driftywinds YTLite",
   "identifier": "com.community.driftywinds.youtube.ytlite",
-  "subtitle": "Latest: YTLite + Tweaks | YouTube v21.50.4",
+  "subtitle": "Latest: YTLite + Tweaks | YouTube v21.51.1",
   "iconURL": "https://raw.githubusercontent.com/DeskHermit/drifty-sidestore/main/assets/ytlite.png",
   "apps": [
     {
       "name": "YTLite",
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "Driftywinds (community repack)",
-      "subtitle": "YTLite + Tweaks | YouTube v21.50.4",
-      "localizedDescription": "Latest release: YTLite + Tweaks | YouTube v21.50.4\nTelegram description: YTLite (v6.0.2 cracked by Ace) + Tweaks v21.50.4\n\nYTLite with additional YouTube tweaks.\nUnofficial, third-party release.",
+      "subtitle": "YTLite + Tweaks | YouTube v21.51.1",
+      "localizedDescription": "Latest release: YTLite + Tweaks | YouTube v21.51.1\nTelegram description: YTLite (v6.0.3 cracked by Ace) + Tweaks v21.51.1\n\nYTLite with additional YouTube tweaks.\nUnofficial, third-party release.",
       "iconURL": "https://raw.githubusercontent.com/DeskHermit/drifty-sidestore/main/assets/ytlite.png",
       "versions": [
+        {
+          "version": "21.51.1",
+          "buildVersion": "21.51.1",
+          "date": "2026-12-23",
+          "downloadURL": "https://github.com/DeskHermit/drifty-sidestore/releases/download/ytlite-raw-tg-24673/YTPlusYTweaks_custom_SDK16.5_v21.51.1.ipa",
+          "size": 158480516,
+          "localizedDescription": "YTLite + Tweaks | YouTube v21.51.1\n\nTelegram description: YTLite (v6.0.3 cracked by Ace) + Tweaks v21.51.1\n\nOriginal Telegram attachment: YTPlusYTweaks_custom_SDK16.5_v21.51.1.ipa\nUpstream version/build: 21.51.1/21.51.1\nSHA-256: 6aa2dbcec32d5f63f01a27c0038fd8b07cb80c1c210cdb6f92dff76327681117\nFile mirrored without modifications."
+        },
         {
           "version": "21.50.4",
           "buildVersion": "21.50.4",
